@@ -9,7 +9,9 @@ export default async function AppLayout({ children }: { children: React.ReactNod
   return (
     <>
       <NavBar email={session.user.email ?? ""} />
-      <main className="mx-auto max-w-5xl px-6 py-8">{children}</main>
+      <main className="px-6 py-8 md:ml-64 md:px-10">
+        <div className="mx-auto max-w-5xl">{children}</div>
+      </main>
     </>
   );
 }
